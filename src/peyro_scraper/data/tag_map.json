@@ -1,0 +1,6 @@
+{
+  "query": "/query",
+  "panel": "/panel",
+  "scrape": "/scrape",
+  "scroll": "/scroll",
+}

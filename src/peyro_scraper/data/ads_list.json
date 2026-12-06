@@ -1,0 +1,15 @@
+{
+    "ads": ["googlesyndication.com", "doubleclick.net", "googleadservices.com","amazon-adsystem.com",
+"taboola.com", "outbrain.com", "media.net", "pubmatic.com", "criteo.com", "criteo.net", "casalemedia.com", "rubiconproject.com", "adnxs.com", "unityads.unity3d.com", "facebook.net", "popads.net", "propellerads.com", "exoclick.com"],
+    "ad_selectors": [ "ins.adsbygoogle", "[id^='google_ads']", "[id^='div-gpt-ad']",
+"iframe[src*='doubleclick.net']", "iframe[src*='googlesyndication']",
+".ad", ".ads", ".advert", ".ad-banner", ".ad-container", ".ad-slot",
+"[class*='ad-wrapper']", "[id*='banner-ad']", "[data-ad-slot]",
+".taboola", "[id^='taboola-']", "[id^='outbrain']", ".OUTBRAIN",
+"[id^='amzn-assoc']", ".mgid", "[id^='mgid']"],
+    "close_selectors": ["#dismiss-button", "#close-button", ".close-button",
+".ad-close", ".close-ad", ".adclose", "[aria-label='Close ad']",
+"[aria-label='Close']", "button[class*='close']", ".modal-close",
+".popup-close", ".interstitial-close", "#card.close-button",
+"[id*='dismiss']", ".sticky-ad-close", ".fc-close"]
+}
